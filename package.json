@@ -1,0 +1,23 @@
+{
+  "name": "example_backup",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vardhaman-Jain1103/-example_backup.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vardhaman-Jain1103/-example_backup/issues"
+  },
+  "homepage": "https://github.com/Vardhaman-Jain1103/-example_backup#readme",
+  "description": "",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
