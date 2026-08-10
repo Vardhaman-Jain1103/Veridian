@@ -421,9 +421,11 @@ Breadcumb
 
     display: grid;
 
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 
     gap: 25px;
+
+  align-items: stretch;
 
 }
 
@@ -447,7 +449,15 @@ Breadcumb
 
     transition: all 0.3s ease;
 
-    display: block;
+    display: flex;
+
+    min-height: 170px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
 
 }
 
@@ -481,9 +491,9 @@ Breadcumb
 
 .drawing-card:hover {
 
-    background: #7c3aed;
+  background: #f2c21a;
 
-    color: #fff;
+  color: #111111;
 
     transform: translateY(-8px);
 
@@ -495,6 +505,26 @@ Breadcumb
 
 /* RESPONSIVE */
 
+@media (max-width: 1199px) {
+
+  .drawing-grid {
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  }
+
+}
+
+@media (max-width: 991px) {
+
+  .drawing-grid {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  }
+
+}
+
 @media (max-width: 768px) {
 
     .section-title {
@@ -502,6 +532,16 @@ Breadcumb
         font-size: 26px;
 
     }
+
+}
+
+@media (max-width: 575px) {
+
+  .drawing-grid {
+
+    grid-template-columns: 1fr;
+
+  }
 
 }
 
@@ -730,7 +770,7 @@ text-decoration:none;
 
 .cta-quote{
 
-background:linear-gradient(45deg, #14b8a6, #0f766e);
+background:#f2c21a;
 
 }
 
@@ -738,7 +778,7 @@ background:linear-gradient(45deg, #14b8a6, #0f766e);
 
 .cta-call{
 
-background:linear-gradient(45deg,#ff9800,#ff5722);
+background:#f2c21a;
 
 }
 
@@ -818,7 +858,7 @@ width:7px;
 
 height:7px;
 
-background:linear-gradient(45deg,#7c3aed,#2dd4bf);
+background:#f2c21a;
 
 margin-right:12px;
 
@@ -836,7 +876,7 @@ transition:.3s;
 
 transform:rotate(45deg) scale(1.6);
 
-background:linear-gradient(45deg,#7c3aed,#ff5722);
+background:#f2c21a;
 
 }
 
@@ -876,7 +916,7 @@ width:100%;
 
 height:100%;
 
-/*background:linear-gradient(rgba(15,23,42,0.88), rgba(0,20,5,.95));*/
+/*background:#f2c21a, rgba(0,20,5,.95));*/
 
 }
 
@@ -944,7 +984,7 @@ width:7px;
 
 height:7px;
 
-background:linear-gradient(45deg,#7c3aed,#2dd4bf);
+background:#f2c21a;
 
 margin-right:12px;
 
@@ -962,7 +1002,7 @@ transition:.3s;
 
 transform:rotate(45deg) scale(1.6);
 
-background:linear-gradient(45deg,#7c3aed,#ff5722);
+background:#f2c21a;
 
 }
 
@@ -1131,5 +1171,6 @@ font-size:18px;
 <script src="assets/js/imagesloaded.pkgd.min.js"></script>
 <script src="assets/js/isotope.pkgd.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script defer src="assets/js/vercel-analytics.js"></script>
 </body>
 </html>
